@@ -17,5 +17,5 @@ Responsibilities to share  :
 
 Tasks : 
 
-1. Everyone downloads the subset of spectra, loads them to Python and runs PCA (for more info : see he Relevant Literature wikipage )
+1. Everyone downloads the subset of spectra, loads them to Python and runs PCA (for more info : see the Relevant Literature wikipage )
 

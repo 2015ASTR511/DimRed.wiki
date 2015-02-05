@@ -39,8 +39,7 @@ Legacy: wget -nv -r -nH --cut-dirs=7 -i spec_filenames.txt -B http://data.sdss3.
 
 BOSS: wget -nv -r -nH --cut-dirs=7 -i spec_filenames.txt -B data.sdss3.org/sas/dr10/boss/spectro/redux/v5_5_12/spectra/
 
-Apparently plates > 3000 are BOSS, <3000 are Legacy. Plate and fiber numbers must be 4 digits (w/ leading 0s).
-How do I specify which plates I want in my SkyServer query (e.g. all Lecacy plates)? Could use SQL...
+Plate and fiber numbers must be 4 digits (w/ leading 0s).
 
 wget mirrored the file organization on the SDSS site: plate/spec-plate-mjd-fiber.fits. For the purpose of reading all specs into python, I found it easier to have all spectra in one folder. Did it manaually this time - how to automate in future?
 

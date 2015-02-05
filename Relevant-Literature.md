@@ -14,3 +14,5 @@
 ## Notes on Accessing SDSS Files
 
 [Data Model for APOGEE Spectra](http://data.sdss3.org/datamodel/files/APOGEE_REDUX/APRED_VERS/APSTAR_VERS/TELESCOPE/LOCATION_ID/apStar.html)
+
+[Science Archive Server (SAS) For Bulk IR Spectra](http://data.sdss3.org/bulkIRSpectra)

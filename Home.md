@@ -15,13 +15,6 @@ Responsibilities to share  :
 3. learning about how to (modify and) run appropriate astroML tools; 
 4. writing analysis summary (including plots) for the “paper”
 
+Tasks : 
+1. Everyone downloads the subset of spectra, loads them to Python and runs PCA 
 
-The team  :
-
-Grace  : 
-
-Doug  : literature search
-
-Chris 
-
-Jake 

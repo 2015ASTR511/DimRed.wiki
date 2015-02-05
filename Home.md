@@ -16,5 +16,6 @@ Responsibilities to share  :
 4. writing analysis summary (including plots) for the “paper”
 
 Tasks : 
-1. Everyone downloads the subset of spectra, loads them to Python and runs PCA 
+
+1. Everyone downloads the subset of spectra, loads them to Python and runs PCA (for more info : see he Relevant Literature wikipage )
 

@@ -11,8 +11,12 @@
 
 [Yellow Book : another link](http://bookzz.org/dl/2327283/15aadd)
 
-## Notes on Accessing SDSS Files
+### Notes on Accessing SDSS Files
 
 [Data Model for APOGEE Spectra](http://data.sdss3.org/datamodel/files/APOGEE_REDUX/APRED_VERS/APSTAR_VERS/TELESCOPE/LOCATION_ID/apStar.html)
 
 [Science Archive Server (SAS) For Bulk IR Spectra](http://data.sdss3.org/bulkIRSpectra)
+
+### Notes on using databases : Astr597b course
+
+[YouTube channel with Mario's lectures](https://www.youtube.com/playlist?list=PLl1A49UEOkK6hUgMTMnvVe5LCnx2lOo-f )

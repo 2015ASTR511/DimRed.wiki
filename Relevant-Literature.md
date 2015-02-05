@@ -20,6 +20,7 @@
 
 ### Notes on Accessing SDSS Files
 
+
 [Data Model for APOGEE Spectra](http://data.sdss3.org/datamodel/files/APOGEE_REDUX/APRED_VERS/APSTAR_VERS/TELESCOPE/LOCATION_ID/apStar.html)
 
 [Science Archive Server (SAS) For Bulk IR Spectra](http://data.sdss3.org/bulkIRSpectra)
@@ -27,8 +28,6 @@
 [CAS](http://skyserver.sdss.org/dr12/en/tools/search/searchhome.aspx): search for objects matching certain criteria. If appropriate fields needed to search SAS are included in query, a button will automatically show up enabling you to get corresponding spectra from SAS. Can also use SQL Queries in CAS Jobs.
 
 [Information on dowloading a large number of spectra](http://www.sdss.org/dr12/data_access/bulk/)
-
-Basics of SDSS Spectra: http://www.sdss3.org/dr10/spectro/spectro_basics.php
 
 ______________________________
 Downlaoding spectra from SkyServer:

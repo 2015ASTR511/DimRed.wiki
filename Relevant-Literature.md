@@ -11,3 +11,6 @@
 
 [ SDMMLA : another link](http://bookzz.org/dl/2327283/15aadd)
 
+## Notes on Accessing SDSS Files
+
+[Data Model for APOGEE Spectra](http://data.sdss3.org/datamodel/files/APOGEE_REDUX/APRED_VERS/APSTAR_VERS/TELESCOPE/LOCATION_ID/apStar.html)

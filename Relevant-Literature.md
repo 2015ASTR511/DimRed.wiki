@@ -2,4 +2,5 @@
 [PCA of stellar spectra in SDSS](http://arxiv.org/abs/1001.4340)
 
 ## 'The Book'
-[Statistics, Data Mining, and Machine Learning in Astronomy](http://gen.lib.rus.ec/search.php?req=Statistics%2C+Data+Mining%2C+and+Machine+Learning+in+Astronomy&lg_topic=libgen&open=0&view=simple&phrase=1&column=def)
+[Statistics, Data Mining, and Machine Learning in Astronomy](http://gen.lib.rus.ec/search.php?req=Statistics%2C+Data+Mining%2C+and+Machine+Learning+in+Astronomy&lg_topic=libgen&open=0&view=simple&phrase=1&column=def) 
+[ SDMMLA : another link](http://bookzz.org/dl/2327283/15aadd)

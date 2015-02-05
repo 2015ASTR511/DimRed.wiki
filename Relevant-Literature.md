@@ -3,6 +3,8 @@
 
 [A Tutorial on PCA](http://arxiv.org/pdf/1404.1100.pdf)
 
+[PCA and Neural Networks on stellar spectra](http://onlinelibrary.wiley.com/doi/10.1046/j.1365-8711.1998.01255.x/pdf)
+
 ## 'The Book'
 [Statistics, Data Mining, and Machine Learning in Astronomy](http://gen.lib.rus.ec/search.php?req=Statistics%2C+Data+Mining%2C+and+Machine+Learning+in+Astronomy&lg_topic=libgen&open=0&view=simple&phrase=1&column=def) 
 [ SDMMLA : another link](http://bookzz.org/dl/2327283/15aadd)

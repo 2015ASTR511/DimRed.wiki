@@ -15,7 +15,7 @@
 ### Notes on using databases : Astr597b course
 
 [YouTube channel with Mario's lectures](https://www.youtube.com/playlist?list=PLl1A49UEOkK6hUgMTMnvVe5LCnx2lOo-f )
-
+[ Mario's Lecture notes on databases](https://github.com/mjuric/ast597b/tree/master/lectures) - see especially lecture from 01-21 on databases.
 ## Notes on Accessing SDSS Files
 
 [Data Model for APOGEE Spectra](http://data.sdss3.org/datamodel/files/APOGEE_REDUX/APRED_VERS/APSTAR_VERS/TELESCOPE/LOCATION_ID/apStar.html)

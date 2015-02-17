@@ -23,6 +23,8 @@
 ### Notes on Accessing SDSS Files
 [Using APOGEE Spectra](http://www.sdss.org/dr12/irspec/spectra/)
 
+[APOGEE Parameter Catalogs](http://www.sdss.org/dr12/irspec/catalogs/)
+
 [Data Model for APOGEE Spectra](http://data.sdss3.org/datamodel/files/APOGEE_REDUX/APRED_VERS/APSTAR_VERS/TELESCOPE/LOCATION_ID/apStar.html)
 
 [Science Archive Server (SAS) For Bulk IR Spectra](http://data.sdss3.org/bulkIRSpectra)

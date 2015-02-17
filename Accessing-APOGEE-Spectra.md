@@ -1,6 +1,6 @@
-## Information on Accessing Relevant Data
+### Information on Accessing Relevant Data
 
-### Notes on Accessing SDSS Files
+#### Notes on Accessing SDSS Files
 [Using APOGEE Spectra](http://www.sdss.org/dr12/irspec/spectra/)
 
 [APOGEE Parameter Catalogs](http://www.sdss.org/dr12/irspec/catalogs/): apogeeStar contains information needed to locate the combined spectra files (apStar files) in the SAS
@@ -13,8 +13,12 @@
 
 [Information on dowloading a large number of spectra](http://www.sdss.org/dr12/data_access/bulk/)
 
+
+
+
 ______________________________
-Grace's Notes: Downloading galaxy spectra from SkyServer:
+##### Notes from previous experience w/ SDSS galaxy spectra:
+*Downloading galaxy spectra from SkyServer*:
 
 First used SkyServer query form to generate .csv file containing plate, MJD, fiber, and other quantities.
 Wrote Python script to convert those values into filenames to feed to the wget command:
@@ -28,7 +32,9 @@ Plate and fiber numbers must be 4 digits (w/ leading 0s).
 wget mirrored the file organization on the SDSS site: plate/spec-plate-mjd-fiber.fits. For the purpose of reading all specs into python, I found it easier to have all spectra in one folder. Did it manaually this time - how to automate in future?
 
 
-Grace's Notes: Manipulating the .fits files in iPython:
+
+
+*Manipulating the .fits files in iPython*:
 
 import pyfits
 fitsfile = pyfits.open(‘filename.fits')

@@ -3,19 +3,18 @@ Welcome to the DimRed wiki!
 Project description:
 http://www.astro.washington.edu/users/ivezic/Teaching/Astr511/lec5.pdf
 
+Using spectra (in [apStar files](http://www.sdss.org/dr12/irspec/)), we will run PCA, ICA and NMF
+methods on them, see astroML Book Figures 7.4, 7.6 and 7.7
 
-Using spectra [apStar files](http://www.sdss.org/dr12/irspec/), we will run PCA, ICA and NMF
-methods on them, see astroML Book Figures 7.4, 7.6 and
-7.7
-
-Responsibilities to share  :  
-
-1. learning about the data properties and starting a “paper” with a brief Introduction about APOGEE and data properties; 
-2. learning about how to download and access data (including writing python code); 
-3. learning about how to (modify and) run appropriate astroML tools; 
-4. writing analysis summary (including plots) for the “paper”
-
-Tasks : 
+Initial Task : 
 
 1. Everyone downloads the subset of spectra, loads them to Python and runs PCA (for more info : see the Relevant Literature wikipage )
 
+Roles to be assigned  :
+(maybe 2 people should be assigned to each role?)
+
+1. Introduction Writer - writing about APOGEE, data properties, science drivers
+2. Data Wrangler - figuring out how to download and store the apStar files containing spectra.
+3. Analysis Performer - writing the code to read in spectra from .fits files and perform PCA (and maybe ICA/NMF/other) analysis. Issues: dealing with flags, partitioning data (e.g. into color bins), speed of computation...
+4. Plot Prettifier - taking rough analysis plots and making them publication quality
+5. Analysis & Discussion Writer - writing up details of analysis & scientific conclusions

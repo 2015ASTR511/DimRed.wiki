@@ -6,11 +6,11 @@ http://www.astro.washington.edu/users/ivezic/Teaching/Astr511/lec5.pdf
 Using spectra (in [apStar files](http://www.sdss.org/dr12/irspec/)), we will run PCA, ICA and NMF
 methods on them, see astroML Book Figures 7.4, 7.6 and 7.7
 
-### Initial Task : 
+### Initial Task: 
 
 1. Everyone downloads the subset of spectra, loads them to Python and runs PCA (for more info : see the Accessing APOGEE Spectra wiki page)
 
-### Roles to be assigned  :
+### Roles to be assigned:
 (maybe 2 people should be assigned to each role?)
 
 1. Introduction Writer - writing about APOGEE, data properties, science drivers

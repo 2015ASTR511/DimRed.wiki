@@ -13,8 +13,8 @@ methods on them, see astroML Book Figures 7.4, 7.6 and 7.7
 ### Roles to be assigned:
 (maybe 2 people should be assigned to each role?)
 
-1. Introduction Writer - writing about APOGEE, data properties, science drivers
-2. Data Wrangler - figuring out how to download and store the apStar files containing spectra.
-3. Analysis Performer - writing the code to read in spectra from .fits files and perform PCA (and maybe ICA/NMF/other) analysis. Issues: dealing with flags, partitioning data (e.g. into color bins), speed of computation...
-4. Plot Prettifier - taking rough analysis plots and making them publication quality
-5. Analysis & Discussion Writer - writing up details of analysis & scientific conclusions
+1. **Introduction Writer** - writing about APOGEE, data properties, science drivers
+2. **Data Wrangler** - figuring out how to download and store the apStar files containing spectra.
+3. **Analysis Performer** - writing the code to read in spectra from .fits files and perform PCA (and maybe ICA/NMF/other) analysis. Issues: dealing with flags, partitioning data (e.g. into color bins), speed of computation...
+4. **Plot Prettifier** - taking rough analysis plots and making them publication quality
+5. **Analysis & Discussion Writer** - writing up details of analysis & scientific conclusions

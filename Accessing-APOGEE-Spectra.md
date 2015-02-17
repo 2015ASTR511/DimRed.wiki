@@ -1,0 +1,1 @@
+## How to get spectra from the SDSS website

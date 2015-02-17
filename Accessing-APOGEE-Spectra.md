@@ -1,6 +1,4 @@
-### Information on Accessing Relevant Data
-
-#### Notes on Accessing SDSS Files
+### Documentation: Accessing Relevant Files
 [Using APOGEE Spectra](http://www.sdss.org/dr12/irspec/spectra/)
 
 [APOGEE Parameter Catalogs](http://www.sdss.org/dr12/irspec/catalogs/): apogeeStar contains information needed to locate the combined spectra files (apStar files) in the SAS

@@ -1,9 +1,10 @@
 # Welcome to the DimRed Wiki!
 
 ### Project description:
-http://www.astro.washington.edu/users/ivezic/Teaching/Astr511/lec5.pdf
+[Lecture Slides](http://www.astro.washington.edu/users/ivezic/Teaching/Astr511/lec5.pdf)
+[APOGEE Overview](http://www.sdss.org/dr12/irspec/)
 
-Using spectra (in [apStar files](http://www.sdss.org/dr12/irspec/)), we will run PCA, ICA and NMF
+Using spectra (in apStar files), we will run PCA, ICA and NMF
 methods on them, see astroML Book Figures 7.4, 7.6 and 7.7
 
 ### Initial Task: 

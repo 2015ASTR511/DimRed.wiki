@@ -1,6 +1,6 @@
 # Welcome to the DimRed Wiki!
 
-Using spectra (in apStar files), we will run PCA, ICA and NMF methods on them, see astroML Book Figures 7.4, 7.6 and 7.7
+We will run PCA, ICA and NMF methods on APOGEE spectra (in apStar files). See astroML Book Figures 7.4, 7.6 and 7.7 for details on these methods.
 
 ### Project description:
 [Lecture Slides](http://www.astro.washington.edu/users/ivezic/Teaching/Astr511/lec5.pdf)

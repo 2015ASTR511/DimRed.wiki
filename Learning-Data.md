@@ -2,7 +2,7 @@
 
 [SDSS data query page](http://data.sdss3.org/advancedIRSearch)
 
-"Search type" tab, then put in field 4558 and make sure to choose "Combined" to get the apStar files.  Get all spectra fits files in the plate. (Should total 265 fits files)
+"Search type" tab, then put in field 4558 and make sure to choose "Combined" just above the Field box to get the apStar files.  Get all spectra fits files in the plate. (Should total 265 fits files)
 
 #### Game plan:
 

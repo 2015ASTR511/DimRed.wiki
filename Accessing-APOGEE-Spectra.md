@@ -3,8 +3,6 @@
 
 [APOGEE Parameter Catalogs](http://www.sdss.org/dr12/irspec/catalogs/): apogeeStar contains information needed to locate the combined spectra files (apStar files) in the SAS
 
-[About Bitmasks](http://www.sdss.org/dr12/algorithms/bitmasks/): useful for the people who will write code to deal with flags
-
 [Data Model for APOGEE Spectra](http://data.sdss3.org/datamodel/files/APOGEE_REDUX/APRED_VERS/APSTAR_VERS/TELESCOPE/LOCATION_ID/apStar.html)
 
 [Science Archive Server (SAS) For Bulk IR Spectra](http://data.sdss3.org/bulkIRSpectra)
@@ -12,6 +10,11 @@
 [CAS](http://skyserver.sdss.org/dr12/en/tools/search/searchhome.aspx): search for objects matching certain criteria. If appropriate fields needed to search SAS are included in query, a button will automatically show up enabling you to get corresponding spectra from SAS. Can also use SQL Queries in CAS Jobs.
 
 [Information on dowloading a large number of spectra](http://www.sdss.org/dr12/data_access/bulk/)
+
+
+##### Other potentially useful information about the data:
+
+[About Bitmasks](http://www.sdss.org/dr12/algorithms/bitmasks/): useful for the people who will write code to deal with flags
 
 
 

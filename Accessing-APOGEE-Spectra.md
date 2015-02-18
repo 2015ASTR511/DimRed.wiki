@@ -1,9 +1,9 @@
 ### Documentation: Accessing Relevant Files
 [Using APOGEE Spectra](http://www.sdss.org/dr12/irspec/spectra/)
 
-[APOGEE Parameter Catalogs](http://www.sdss.org/dr12/irspec/catalogs/): apogeeStar contains information needed to locate the combined spectra files (apStar files) in the SAS
-
 [Data Model for APOGEE Spectra](http://data.sdss3.org/datamodel/files/APOGEE_REDUX/APRED_VERS/APSTAR_VERS/TELESCOPE/LOCATION_ID/apStar.html)
+
+[APOGEE Parameter Catalogs](http://www.sdss.org/dr12/irspec/catalogs/): apogeeStar contains information needed to locate the combined spectra files (apStar files) in the SAS
 
 [Science Archive Server (SAS) For Bulk IR Spectra](http://data.sdss3.org/bulkIRSpectra)
 

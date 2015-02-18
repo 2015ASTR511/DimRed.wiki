@@ -14,7 +14,7 @@
 
 ##### Other potentially useful information about the data:
 
-[About Bitmasks](http://www.sdss.org/dr12/algorithms/bitmasks/): useful for the people who will write code to deal with flags
+[About Bitmasks](http://www.sdss.org/dr12/algorithms/bitmasks/): useful for the people who will write code to deal with flags; can actually include flag checking in the SQL query to CAS!
 
 
 

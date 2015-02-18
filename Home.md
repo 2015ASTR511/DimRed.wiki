@@ -22,7 +22,10 @@ We will run PCA, ICA and NMF methods on APOGEE spectra (in apStar files). See as
 3. **Analysis Performer** - writing the code to read in spectra from .fits files and perform PCA (and maybe ICA/NMF/other) analysis. Issues: dealing with flags, partitioning data (e.g. into color bins), speed of computation...
   * Grace 1
   * Jake 2
+  * Diana 1/2
 4. **Plot Prettifier** - taking rough analysis plots and making them publication quality
   * Jake 1 
+  * Diana 1/2
 5. **Analysis & Discussion Writer** - writing up details of analysis & scientific conclusions
   * Grace 2
+  * Diana 3

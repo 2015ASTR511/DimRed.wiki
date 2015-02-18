@@ -1,8 +1,9 @@
 # Welcome to the DimRed Wiki!
 
+### Project description:
+
 We will run PCA, ICA and NMF methods on APOGEE spectra (in apStar files). See astroML Book Figures 7.4, 7.6 and 7.7 for details on these methods.
 
-### Project description:
 [Lecture Slides](http://www.astro.washington.edu/users/ivezic/Teaching/Astr511/lec5.pdf)
 
 [APOGEE Overview](http://www.sdss.org/dr12/irspec/)

@@ -2,6 +2,7 @@
 
 ### Project description:
 [Lecture Slides](http://www.astro.washington.edu/users/ivezic/Teaching/Astr511/lec5.pdf)
+
 [APOGEE Overview](http://www.sdss.org/dr12/irspec/)
 
 Using spectra (in apStar files), we will run PCA, ICA and NMF

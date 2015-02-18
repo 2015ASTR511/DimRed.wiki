@@ -1,4 +1,4 @@
-### 265 Stellar spectra from single plate number to normalize analysis across group members:
+#### 265 Stellar spectra from single plate number to normalize analysis across group members
 
 [SDSS data query page](http://data.sdss3.org/advancedIRSearch)
 

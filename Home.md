@@ -18,6 +18,7 @@ We will run PCA, ICA and NMF methods on APOGEE spectra (in apStar files). See as
 1. **Introduction Writer** - writing about APOGEE, data properties, science drivers
   * Jake 3
   * Chris 1
+  * Doug 2
 2. **Data Wrangler** - figuring out how to download and store the apStar files containing spectra.
   * Grace 3
   * Chris 2
@@ -25,7 +26,7 @@ We will run PCA, ICA and NMF methods on APOGEE spectra (in apStar files). See as
   * Grace 1
   * Jake 2
   * Diana 1/2
-
+  * Doug 1
 4. **Plot Prettifier** - taking rough analysis plots and making them publication quality
   * Jake 1 
   * Diana 1/2
@@ -33,3 +34,4 @@ We will run PCA, ICA and NMF methods on APOGEE spectra (in apStar files). See as
 5. **Analysis & Discussion Writer** - writing up details of analysis & scientific conclusions
   * Grace 2
   * Diana 3
+  * Doug 3

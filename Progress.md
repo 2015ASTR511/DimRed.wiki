@@ -12,3 +12,7 @@
 3. Data access and storage: 
 	- Once we are sure that PCA is giving us reasonable results for learning data, need to figure out how to efficiently download all .fits files.
 	- Look into efficient ways to read large numbers of .fits files into Python; this will take a LONG time just using pyfits.
+
+#### Completed Tasks: 
+
+*Comment on what you've done this week here.*

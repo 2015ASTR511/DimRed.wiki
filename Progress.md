@@ -22,4 +22,4 @@
 
 Grace added code to the repo to read in the "learning dataset" of ~200 .fits files, generate an array of spectra, and run PCA on that set. A SQL query to get a list of metallicities in the same order as those filenames was also added; this can be modified to get other quantities of interest from CAS. 
 
-Diana added code to try masking out the gaps between chips in the spectra.
+Diana added code to attempt at handling gaps in the spectra. Tried a few methods: 1) identify common gaps (chip gaps) amongst all spectra and fill them in with values drawn from Gaussian distribution centered around median of each spectrum. 2) identify gaps in each spectrum, fill in w/values drawn from normal distribution 3) mask out portions of spectrum where bad data exists for >5% of population 

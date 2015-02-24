@@ -16,3 +16,10 @@
 #### Completed Tasks: 
 
 *Comment on what you've done this week here.*
+
+
+#### Status on 2/24:
+
+Grace added code to the repo to read in the "learning dataset" of ~200 .fits files, generate an array of spectra, and run PCA on that set. A SQL query to get a list of metallicities in the same order as those filenames was also added; this can be modified to get other quantities of interest from CAS. 
+
+Diana added code to try masking out the gaps between chips in the spectra.

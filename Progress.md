@@ -15,8 +15,7 @@
 
 #### Completed Tasks: 
 
-*Comment on what you've done this week here.*
-
+2/25: Grace added code to reject spectra that have any "and starflag" set, make a scree plot, and plot the data transformed into the lower-dimensional space of PCs color coded by [Fe/H], Teff, and log(g). Also added SQL query to get the relevant data. Moved code to an iPython Notebook to facilitate sharing plots: http://nbviewer.ipython.org/github/2015ASTR511/DimRed/blob/master/InitialExperiments/PCA_APOGEE.ipynb
 
 #### Status on 2/24:
 

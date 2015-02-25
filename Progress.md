@@ -3,7 +3,7 @@
 	- Anyone interested in working on the analysis should become familiar with the data; see links on the “Accessing APOGEE Spectra” wiki page.
 	- Figure out how to deal with masking, rejecting bad spectra, etc.
 	- Get PCA working properly.
-	- Make a plot of the learning dataset transformed into the space of the first two PCs, color coded by quantities of interest (metallicity, T_eff, log(g)).
+	- ~~Make a plot of the learning dataset transformed into the space of the first two PCs, color coded by quantities of interest (metallicity, T_eff, log(g)).~~
 
 2. Introduction:
 	- Get a draft of the background information on APOGEE and science drivers for doing PCA on stellar spectra.
@@ -16,6 +16,8 @@
 #### Completed Tasks: 
 
 2/25: Grace added code to reject spectra that have any "and starflag" set, make a scree plot, and plot the data transformed into the lower-dimensional space of PCs color coded by [Fe/H], Teff, and log(g). Also added SQL query to get the relevant data. Moved code to an iPython Notebook to facilitate sharing plots: http://nbviewer.ipython.org/github/2015ASTR511/DimRed/blob/master/InitialExperiments/PCA_APOGEE.ipynb
+
+**Important Note: ** git is not very good at dealing with conflicts in iPython Notebooks, so make sure you always pull from the repo before editing the notebook and commit your changes often!
 
 #### Status on 2/24:
 

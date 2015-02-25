@@ -4,6 +4,7 @@
 	- Figure out how to deal with masking, rejecting bad spectra, etc.
 	- Get PCA working properly.
 	- ~~Make a plot of the learning dataset transformed into the space of the first two PCs, color coded by quantities of interest (metallicity, T_eff, log(g)).~~
+        - Run the test Zeljko suggested to make sure that masking doesn't affect PCA result
 
 2. Introduction:
 	- Get a draft of the background information on APOGEE and science drivers for doing PCA on stellar spectra.

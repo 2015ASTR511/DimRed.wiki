@@ -5,7 +5,7 @@
   - Get PCA working properly.
   - ~~Make a plot of the learning dataset transformed into the space of the first two PCs, color coded by quantities of interest (metallicity, T_eff, log(g)).~~
   - Run the test Zeljko suggested to make sure that masking doesn't affect PCA result
-  - Make the 4-D plot looking for correlations between [Fe/H], [$\alpha$/H] and 2 PCs. Need to use full sample, taking narrow bins in T_eff. Figure out how to construct list of filenames for input to wget command.
+  - Make the 4-D plot looking for correlations between [Fe/H], [alpha/H] and 2 PCs. Need to use full sample, taking narrow bins in T_eff. Figure out how to construct list of filenames for input to wget command.
 
 2. Introduction:
   - Get a draft of the background information on APOGEE and science drivers for doing PCA on stellar spectra.

@@ -1,4 +1,12 @@
-## Sample of 265 stellar spectra from single plate number to normalize analysis across group members
+## All apStar files
+
+The apstar .fits files and the aspcapStar .fits table will be on the scratch disk at 
+
+`/astro/store/scratch/tmp/DimRed`
+
+## Sample of 265 stellar spectra
+
+Use spectra from single plate number to normalize initial analysis across group members.
 
 [SDSS data query page](http://data.sdss3.org/advancedIRSearch)
 
@@ -7,9 +15,3 @@
 #### Game plan:
 
 Read in, combine, and perform PCA (via astroML or scikit-learn) analysis on 265 spectra. 
-
-## All apStar files
-
-The apstar .fits files and the aspcapStar .fits table will be on the scratch disk at 
-
-`/astro/store/scratch/tmp/DimRed`

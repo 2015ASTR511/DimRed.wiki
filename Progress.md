@@ -20,7 +20,7 @@
 2/25: Grace added code to reject spectra that have any "and starflag" set, make a scree plot, and plot the data transformed into the lower-dimensional space of PCs color coded by [Fe/H], Teff, and log(g). Also added SQL query to get the relevant data. Moved code to an iPython Notebook to facilitate sharing plots: http://nbviewer.ipython.org/github/2015ASTR511/DimRed/blob/master/InitialExperiments/PCA_APOGEE.ipynb
 
 2/27: Jake modified the astroML color plot code for use in this project. Right now plotting [Fe/H] vs. [alpha/M] and PC2 vs. PC1. We'll want to adjust the color scaling to bring out trends. More tweaking forthcoming. Check out the plots on the PCA_APOGEE ipython notebook!  
-* Update 2/28: created \texttt{make_color_plot()} function and showed some example plots that can be made. Colors will still need to be tweaked when more stars are plotted. 
+Update 2/28: created make_color_plot() function and showed some example plots that can be made. Colors will still need to be tweaked when more stars are plotted. 
 
 **Important Note**: git is not very good at dealing with conflicts in iPython Notebooks, so make sure you always pull from the repo before editing the notebook and commit your changes often!
 

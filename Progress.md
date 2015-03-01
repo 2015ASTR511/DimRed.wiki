@@ -11,7 +11,7 @@
 
 #### Completed Tasks: 
 
-* **3/day**: Comment on work you've done here.*
+*month/day: Comment on work you've done here.*
 
 ## Tasks for the week of 2/23 - 3/2
 1. Data analysis: 

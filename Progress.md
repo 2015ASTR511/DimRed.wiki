@@ -1,3 +1,18 @@
+## Tasks for the week of 3/2 - 3/9
+
+1. Data analysis:
+  - Anyone interested in working on the analysis should become familiar with the data if you have not done so already; see links on the “Accessing APOGEE Spectra” wiki page.
+  - Finalize cuts/masking procedure. Compare with other group. Should we do any masking at the pixel level?
+  - Run our PCA code on subsamples of spectra from the full dataset, selected in narrow bins of Teff.
+  - Run the test Zeljko suggested to make sure that masking doesn't affect PCA result
+
+2. Introduction:
+  - Keep working on the Introduction section of the paper. 
+
+#### Completed Tasks: 
+
+* **3/day**: Comment on work you've done here.*
+
 ## Tasks for the week of 2/23 - 3/2
 1. Data analysis: 
   - Anyone interested in working on the analysis should become familiar with the data; see links on the “Accessing APOGEE Spectra” wiki page.
@@ -10,7 +25,6 @@
 2. Introduction:
   - Got a draft of the background information on APOGEE and science drivers for doing PCA on stellar spectra (Chris) : available on the sharelatex link (NB very preliminary, I'm not sure what we're doing exactly, so it's kind of nebulous. I followed Hartmann+2015 about APOGEE, and Shlens+2014, McGurk+2010 about PCA. What is kind of a problem atm is that some of the APOGEE technical papers that Hartmann refers to have not yet been written (eg. Wilson+2015). I'm sure they will appear at arxiv at some point (or adsabs or google... ). I gather that what we are doing mirrors what McGurk+2010 did with SDSS spectra, doing PCA to reduce the dimensionality of the data, look for correlations which would be more free from mixing various statistical and systematic errors that such correlations would be prone to without PCA. In the very early days PCA was helpful to just make it computationally possible to analyze multiple spectra and store them easily (hence dimensionality reduction, like for JPEG image format). Now however, storage or processing is not that much of an issue, but I thought that LSST pipeline would surely benefit from ability to determine  'on-the-fly' a lot more about a given spectrum than what otherwise may require analysis, fitting, etc., and thus speed-up the way in which telescope responds to spectral variations in real time.  
 : sorry for a longish comment. I'll work on it more. (Chris)
-
 
 3. Data access and storage: 
   - Once we are sure that PCA is giving us reasonable results for learning data, need to figure out how to efficiently download all .fits files.
@@ -26,6 +40,8 @@
 Update 2/28: created make_color_plot() function and showed some example plots that can be made. Colors will still need to be tweaked when more stars are plotted. 
 
 **2/28**: Grace (with help from John L) generated a list of all apStar filenames to pass to wget command. As of 4pm, wget is chugging away, downloading spectra to `/astro/store/scratch/tmp/DimRed/apStar/`. Should have plenty of space on scratch disk - 1.2T available, expect ~100-200G when all spectra are downloaded.
+
+Chris started on the Introduction and Methods sections of the paper, with references.
   
 #### Status on 2/24:
 

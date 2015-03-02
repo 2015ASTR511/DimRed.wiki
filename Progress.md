@@ -13,6 +13,8 @@
 
 **3/2**: Grace wrote code to save arrays of spectra, flags, and indices corresponding to rows in the allStar table in 100K wide bins in Teff. These files are in `/astro/store/scratch/tmp/DimRed/dataChunks/`. Code currently running, can test PCA on Teff chunks any time now. A 20G file of all spectra exists (spectra.npz), but causes memory issues when loaded in Python.
 
+Jake added triangle plot to the PCA_APOGEE notebook to show correlations between eigencoefficients.
+
 ## Tasks for the week of 2/23 - 3/2
 1. Data analysis: 
   - Anyone interested in working on the analysis should become familiar with the data; see links on the “Accessing APOGEE Spectra” wiki page.

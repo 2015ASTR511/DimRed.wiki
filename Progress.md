@@ -11,7 +11,7 @@
 
 #### Completed Tasks: 
 
-*month/day: Comment on work you've done here.*
+**3/2**: Grace wrote code to save arrays of spectra, flags, and indices corresponding to rows in the allStar table in 100K wide bins in Teff. These files are in `/astro/store/scratch/tmp/DimRed/dataChunks/`. Code currently running, can test PCA on Teff chunks any time now. A 20G file of all spectra exists (spectra.npz), but causes memory issues when loaded in Python.
 
 ## Tasks for the week of 2/23 - 3/2
 1. Data analysis: 

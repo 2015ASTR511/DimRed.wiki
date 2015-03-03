@@ -15,6 +15,10 @@
 
 Jake added triangle plot to the PCA_APOGEE notebook to show correlations between eigencoefficients.
 
+Grace added a notebook to test PCA on one chunk of spectra (no flagging done; 4000K < Teff < 4100K, 2888 spectra). Don't think that the recovered PCs are meaningful; they seem to only reflect noise at the edges of masked regions. Still need to figure out best way to mask the chip gaps and normalize input spectra.
+
+http://nbviewer.ipython.org/github/2015ASTR511/DimRed/blob/master/Analysis/PCA_AllData.ipynb
+
 ## Tasks for the week of 2/23 - 3/2
 1. Data analysis: 
   - Anyone interested in working on the analysis should become familiar with the data; see links on the “Accessing APOGEE Spectra” wiki page.

@@ -19,7 +19,7 @@ Grace added a notebook to test PCA on one chunk of spectra (no flagging done; 40
 
 http://nbviewer.ipython.org/github/2015ASTR511/DimRed/blob/master/Analysis/PCA_AllData.ipynb
 
-**3/3**: Found that parameters are not correctly aligned with spectra due to filename ordering issues; currently running code to re-make the chunks of spectra binned in Teff. Will update analysis in the above notebook when corrected files available.
+**3/3**: Found that parameters are not correctly aligned with spectra due to filename ordering and naming issues (which Diana fixed); currently running code to re-make the chunks of spectra binned in Teff. Will update analysis in the above notebook when corrected files available.
 
 ## Tasks for the week of 2/23 - 3/2
 1. Data analysis: 

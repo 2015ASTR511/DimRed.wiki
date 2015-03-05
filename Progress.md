@@ -21,6 +21,14 @@ http://nbviewer.ipython.org/github/2015ASTR511/DimRed/blob/master/Analysis/PCA_A
 
 **3/3**: Found that parameters are not correctly aligned with spectra due to filename ordering and naming issues (which Diana fixed); currently running code to re-make the chunks of spectra binned in Teff. Re-ran the notebook to analyze one chunk of data binned correctly in Teff. Looks like we may want to try manifold learning...
 
+**3/5**: Grace made another PCA notebook that shows the same analysis but with all stars with any bit set in the StarFlag bit mask removed from the sample. Much cleaner; appears to be a gradient in [Fe/H] in the space of eigencoefficients. 
+
+http://nbviewer.ipython.org/github/2015ASTR511/DimRed/blob/master/Analysis/PCA_AllData_RemoveFlags.ipynb
+
+Also very quickly tried out manifold learning (Locally Linear Embedding, NMF), but didn't get any interesting or meaningful results.
+
+
+
 ## Tasks for the week of 2/23 - 3/2
 1. Data analysis: 
   - Anyone interested in working on the analysis should become familiar with the data; see links on the “Accessing APOGEE Spectra” wiki page.
